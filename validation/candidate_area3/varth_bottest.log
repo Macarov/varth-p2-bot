@@ -1,0 +1,16 @@
+f=300 show=01 pin=00 step=10 part=0 as=0 area=0 cam=0,0 P1=(0,0,l00,p0,b0) P2=(0,0,l00,p0,w0,b0,inv00) t2=00 d2=00
+f=600 show=01 pin=00 step=8 part=0 as=6 area=0 cam=0,0 P1=(0,0,l00,p0,b0) P2=(0,0,l00,p0,w0,b0,inv00) t2=00 d2=00
+f=900 show=00 pin=03 step=2 part=0 as=4 area=0 cam=0,0 P1=(0,0,l03,p0,b0) P2=(0,0,l03,p0,w0,b0,inv00) t2=00 d2=00
+f=1200 show=00 pin=03 step=2 part=2 as=2 area=3 cam=512,122 P1=(592,246,l03,p1,b3) P2=(643,271,l03,p1,w0,b3,inv2C) t2=02 d2=02
+f=1500 show=00 pin=03 step=2 part=2 as=2 area=3 cam=512,272 P1=(592,396,l03,p1,b3) P2=(622,439,l03,p1,w0,b3,inv00) t2=01 d2=02
+f=1800 show=00 pin=03 step=2 part=2 as=2 area=3 cam=512,422 P1=(592,546,l03,p1,b3) P2=(646,670,l03,p2,w0,b3,inv33) t2=02 d2=02
+f=2100 show=00 pin=03 step=2 part=2 as=2 area=3 cam=512,512 P1=(592,636,l03,p1,b3) P2=(604,804,l03,p3,w0,b3,inv55) t2=02 d2=02
+f=2400 show=00 pin=03 step=2 part=2 as=2 area=3 cam=471,573 P1=(551,698,l02,p1,b3) P2=(617,867,l03,p3,w0,b3,inv00) t2=01 d2=02
+f=2700 show=00 pin=03 step=2 part=2 as=2 area=3 cam=413,660 P1=(493,785,l02,p1,b3) P2=(524,839,l03,p3,w0,b3,inv00) t2=01 d2=02
+f=3000 show=00 pin=03 step=2 part=2 as=2 area=3 cam=360,739 P1=(440,864,l02,p1,b3) P2=(458,1023,l03,p4,w0,b3,inv49) t2=02 d2=02
+f=3300 show=00 pin=03 step=2 part=2 as=2 area=3 cam=295,837 P1=(375,962,l01,p1,b3) P2=(405,1115,l03,p4,w0,b2,inv07) t2=02 d2=02
+f=3600 show=00 pin=03 step=2 part=2 as=2 area=3 cam=256,894 P1=(336,1019,l01,p1,b3) P2=(348,1065,l03,p4,w0,b2,inv00) t2=01 d2=02
+f=3900 show=00 pin=03 step=2 part=2 as=2 area=3 cam=293,949 P1=(378,1061,l01,p1,b3) P2=(385,1107,l03,p5,w0,b2,inv20) t2=02 d2=02
+f=4200 show=00 pin=03 step=2 part=2 as=2 area=3 cam=362,1053 P1=(378,1054,l00,p0,b0) P2=(435,1222,l03,p5,w0,b2,inv00) t2=01 d2=02
+f=4500 show=00 pin=02 step=2 part=2 as=2 area=3 cam=436,1165 P1=(378,1054,l00,p0,b0) P2=(512,1259,l03,p5,w0,b3,inv00) t2=01 d2=02
+f=4800 show=00 pin=02 step=2 part=2 as=2 area=3 cam=506,1270 P1=(378,1054,l00,p0,b0) P2=(580,1355,l03,p5,w0,b4,inv51) t2=02 d2=02

@@ -1,0 +1,14 @@
+# Local working output
+backups/
+dev_work/
+*.zip
+__pycache__/
+*.pyc
+*.prev.log
+*.prev.csv
+
+# Do not commit the derived ROM dump or raw survey dumps
+varth_maincpu_rom.bin
+area_survey_*/
+terrain_survey_*/
+shots_*/

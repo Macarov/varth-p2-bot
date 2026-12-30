@@ -1,0 +1,30 @@
+      0  init ok: bot enabled; F2=KEYCODE_F2; boxes=148; fire 2/2; horizon=32; margin=5; terrain map=true
+      1  mode=other show=0 playersIn=0 step=0 part=0 astep=0
+    123  mode=pod_select show=0 playersIn=0 step=2 part=0 astep=0
+    124  mode=attract show=1 playersIn=0 step=4 part=0 astep=0
+    701  mode=other show=0 playersIn=3 step=0 part=0 astep=0
+    733  mode=pod_select show=0 playersIn=3 step=2 part=0 astep=0
+    953  mode=other show=0 playersIn=3 step=2 part=2 astep=0
+    955  mode=playing show=0 playersIn=3 step=2 part=2 astep=2
+    957  bombs changed 0 -> 3 at pos=(240,-13)
+    957  P2 BACK at pos=(240,-13) there=02 doing=00 lives=03 inv=F0
+   1004  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=F0 pos=(240,148) scr=(160,259) move=(-1,1) dash=false threats=2 item=- aim=- terrain=0/0 near=FFF68E:k03:g-1.4 score=2807
+   1064  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=B4 pos=(238,203) scr=(159,234) move=(0,0) dash=false threats=1 item=- aim=- terrain=0/0 near=FFC00E:k09:g220.9 score=0
+   1124  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=78 pos=(179,233) scr=(127,234) move=(0,-1) dash=false threats=13 item=- aim=FFC00E(k=09,160,309) terrain=0/0 near=FFC00E:k09:g63.0 score=2
+   1184  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=3C pos=(174,253) scr=(123,244) move=(0,0) dash=false threats=15 item=- aim=FFCE8E(k=04,48,480) terrain=0/0 near=FFBF0E:k09:g66.8 score=5
+   1244  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(197,268) scr=(137,259) move=(1,-1) dash=false threats=17 item=- aim=FFD00E(k=04,255,480) terrain=0/0 near=FFBE8E:k09:g82.4 score=2
+   1304  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(212,291) scr=(145,266) move=(0,0) dash=false threats=17 item=- aim=FFF48E(k=0E,204,462) terrain=0/0 near=FFBE0E:k09:g136.6 score=0
+   1364  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(196,321) scr=(136,266) move=(-1,0) dash=false threats=16 item=- aim=FFBF8E(k=09,112,405) terrain=0/0 near=FFBF0E:k09:g94.7 score=1
+   1424  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(201,350) scr=(138,267) move=(0,0) dash=false threats=13 item=- aim=FFCF0E(k=04,227,498) terrain=0/0 near=FFBE8E:k09:g88.0 score=1
+   1484  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(213,374) scr=(145,273) move=(0,0) dash=false threats=13 item=- aim=FFCF0E(k=04,227,549) terrain=0/0 near=FFC00E:k09:g102.4 score=1
+   1544  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(213,404) scr=(145,273) move=(0,0) dash=false threats=10 item=- aim=FFF4CE(k=0E,225,587) terrain=0/0 near=FFF60E:k27:g168.7 score=1
+   1604  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(203,445) scr=(139,262) move=(-1,1) dash=true threats=5 item=FFF94E(146,661) aim=FFF44E(k=0E,246,668) terrain=0/0 near=FFF44E:k0E:g221.7 score=28
+   1664  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(117,587) scr=(91,150) move=(0,1) dash=true threats=2 item=FFF94E(113,648) aim=- terrain=0/0 near=FFBE0E:k0B:g195.3 score=11
+   1724  state lives=03 power=0 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(112,656) scr=(89,111) move=(0,0) dash=false threats=2 item=FFF94E(141,681) aim=- terrain=0/0 near=FFBE0E:k0B:g142.7 score=9
+   1751  power changed 0 -> 1 (wtype=0 lives=03 bombs=3)
+   1784  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=43 pos=(185,625) scr=(144,172) move=(1,-1) dash=false threats=2 item=- aim=FFBE0E(k=0B,256,730) terrain=0/0 near=FFBE0E:k0B:g100.1 score=0
+   1844  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=07 pos=(187,612) scr=(145,215) move=(0,0) dash=false threats=8 item=- aim=- terrain=0/0 near=FFBE0E:k0B:g115.6 score=1
+   1904  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(187,642) scr=(145,215) move=(0,0) dash=false threats=11 item=- aim=FFBE0E(k=0B,259,731) terrain=0/0 near=FFBE0E:k0B:g87.8 score=3
+   1964  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(187,654) scr=(145,233) move=(0,-1) dash=false threats=15 item=- aim=FFCE0E(k=04,232,725) terrain=0/0 near=FFDC0E:k04:g44.5 score=3
+   2024  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(178,643) scr=(140,274) move=(0,0) dash=false threats=14 item=- aim=FFCE0E(k=04,232,674) terrain=0/0 near=FFF64E:k27:g35.6 score=2
+   2084  state lives=03 power=1 wtype=0 pod_on=0 pod_type=0 pod_pwr=0 bombs=3 inv=00 pos=(171,666) scr=(136,281) move=(0,0) dash=false threats=11 item=- aim=FFCF8E(k=04,232,709) terrain=0/0 near=FFDBCE:k04:g22.4 score=2

@@ -1,0 +1,6 @@
+f=300 show=01 pin=00 step=10 part=0 as=0 cam=0,0 P1=(0,0,l00,p0,b0) P2=(0,0,l00,p0,b0,inv00) t2=00 d2=00
+f=600 show=01 pin=00 step=8 part=0 as=6 cam=0,0 P1=(0,0,l00,p0,b0) P2=(0,0,l00,p0,b0,inv00) t2=00 d2=00
+f=900 show=00 pin=03 step=2 part=0 as=4 cam=0,0 P1=(0,0,l03,p0,b0) P2=(0,0,l03,p0,b0,inv00) t2=00 d2=00
+f=1200 show=00 pin=03 step=2 part=2 as=2 cam=35,122 P1=(144,246,l03,p0,b3) P2=(174,261,l03,p0,b3,inv2C) t2=02 d2=02
+f=1500 show=00 pin=03 step=2 part=2 as=2 cam=52,272 P1=(144,396,l03,p0,b3) P2=(213,382,l03,p0,b3,inv00) t2=01 d2=02
+f=1800 show=00 pin=03 step=2 part=2 as=2 cam=26,422 P1=(144,546,l03,p0,b3) P2=(187,593,l03,p1,b3,inv33) t2=02 d2=02
